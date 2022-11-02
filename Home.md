@@ -30,15 +30,15 @@ I Wiki'en finder du al relevant information om, hvordan du deler data i GBIF og 
 **Guide til Wiki ved publicering af data:**
 
 *Første skridt: Opstilling og formatering af data*<br>
-For at kunne publicere data i GBIF, skal data opstilles og formateres, så at de er kompatible med GBIFs dataportal. Til dette formål har wikien to spor, som man kan vælge imellem. [Spor 1]() er til dem, som har erfaring med at opstille data, og som har mod på at følge en vejledning og opstille data selv, og [Spor 2]() er til dem, som har brug for hjælp til overhovedet at komme i gang. Vælg det spor, som er relevant for dig.
+For at kunne publicere data i GBIF, skal data opstilles og formateres, så at de er kompatible med GBIFs dataportal. Til dette formål har wikien to spor, som man kan vælge imellem. [Spor 1](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-1---Sådan-opstiller-og-formaterer-du-data-selv) er til dem, som har erfaring med at opstille data, og som har mod på at følge en vejledning og opstille data selv, og [Spor 2](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-2---Få-hjælp-til-at-komme-igang) er til dem, som har brug for hjælp til overhovedet at komme i gang. Vælg det spor, som er relevant for dig.
 
 **OBS!** Hvis du vælger Spor 1, og du endnu ikke har været i kontakt med [DanBIF](mailto:danbif@snm.ku.dk) om publicering af data, må du meget gerne give os besked på mail om, at du godt kunne tænke dig at dele data i GBIF. Så er vi forberedte på, at der er ny data på vej.
 
 *Andet skridt: Hvordan skal data publiceres?*<br>
-Data kan publiceres til GBIF på forskellige måder, så du skal tage stilling til, hvordan dit datasæt skal publiceres, og hvem der eventuelt skal stå som publisher. Wiki-siden [[Sådan publiceres data i GBIF]] introducerer mulighederne, men den endelige beslutning plejer at foregå i samråd og med yderligere vejledning fra DanBIF.
+Data kan publiceres til GBIF på forskellige måder, så du skal tage stilling til, hvordan dit datasæt skal publiceres, og hvem der eventuelt skal stå som publisher. Wiki-siden [Sådan publiceres data i GBIF](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Sådan-publiceres-data-i-GBIF) introducerer mulighederne, men den endelige beslutning plejer at foregå i samråd og med yderligere vejledning fra DanBIF.
 
 *Tredje skridt: Forbered metadata*<br>
-Når dit datasæt publiceres i GBIF, publiceres det sammen med information om datasættet (metadata), herunder hvad det er for et datasæt, hvor det kommer fra, og hvem der har skabt det. En del af den information har vi brug for din hjælp til at skrive. Se siden [[Publicering af metadata]] for en liste over, hvad du skal forberede.
+Når dit datasæt publiceres i GBIF, publiceres det sammen med information om datasættet (metadata), herunder hvad det er for et datasæt, hvor det kommer fra, og hvem der har skabt det. En del af den information har vi brug for din hjælp til at skrive. Se siden [Publicering af metadata](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Publicering-af-metadata) for en liste over, hvad du skal forberede.
 
 *Eventuelt fjerde skridt: Opdateringer til datasæt*<br>
-Dette skridt er relevant for dig, som har fået dit datasæt publiceret ved hjælp af DanBIF, og som har planer om at komme med opdateringer til datasættet i fremtiden. Se siden [[Sådan opdaterer du dit datasæt i GBIF]] for mere information.
+Dette skridt er relevant for dig, som har fået dit datasæt publiceret ved hjælp af DanBIF, og som har planer om at komme med opdateringer til datasættet i fremtiden. Se siden [Sådan opdaterer du dit datasæt i GBIF](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Sådan-opdaterer-du-dit-datasæt-i-GBIF) for mere information.
