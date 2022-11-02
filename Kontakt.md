@@ -1,5 +1,5 @@
-<img src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/DB_logo_72dpi_CMYK.gif" width=35%>
-
+[<img src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/DB_logo_72dpi_CMYK.gif" width=20%>](https://danbif.dk)
+<br><br>
 DanBIF - Danish Biodiversity Information Facility<br>
 Sektion for Digitale Samlinger<br>
 Statens Naturhistoriske Museum<br>

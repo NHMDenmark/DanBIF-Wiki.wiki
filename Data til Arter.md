@@ -1,4 +1,4 @@
-[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/arter-logo-pos.jpeg" width=35%>](https://arter.dk/landing-page)
+[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/arter-logo-pos.jpeg" width=20%>](https://arter.dk/landing-page)
 
 ### Hvad er Arter?
 

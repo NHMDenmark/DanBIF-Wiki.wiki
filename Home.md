@@ -1,6 +1,6 @@
 # Velkommen til DanBIFs Wiki side
 
-<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/DB_logo_72dpi_CMYK.gif" width=35%>
+[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/DB_logo_72dpi_CMYK.gif" width=20%>](https://danbif.dk)
 
 ### Hvad er DanBIF? 
 
@@ -12,9 +12,9 @@ DanBIF gør danske, færøske og grønlandske biodiversitetsdata tilgængelige p
 
 DanBIF er en del af Sektionen for Digitale Samlinger under Statens Naturhistoriske Museum ved Københavns Universitet.
 
-[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/arter-logo-pos.jpeg" width=20%>](https://arter.dk/landing-page)
+[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/arter-logo-pos.jpeg" width=15%>](https://arter.dk/landing-page)
 
-[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/gbif-standard-logo-green.png" width=25%>](https://www.gbif.org) 
+[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/gbif-standard-logo-green.png" width=20%>](https://www.gbif.org) 
 
   
 ### Sådan deler du data i GBIF og Arter
