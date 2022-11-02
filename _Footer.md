@@ -1,1 +1,1 @@
-<div align="center">Se mere generelt om GBIF og DanBIF på [www.danbif.dk](https://danbif.dk)
+<center>**Se mere generelt om GBIF og DanBIF på [www.danbif.dk](https://danbif.dk)**</center>
