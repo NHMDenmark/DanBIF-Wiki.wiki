@@ -1,0 +1,1 @@
+Se mere generelt om GBIF og DanBIF på [www.danbif.dk](https://danbif.dk)
