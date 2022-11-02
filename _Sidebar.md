@@ -1,5 +1,4 @@
-Oversigt over DanBIF Wiki
----
+**Oversigt over DanBIF Wiki**
 
 * [[Home]]
 	+ [Hvad er DanBIF?](https://github.com/NHMDenmark/DanBIF-Wiki/wiki#hvad-er-danbif)
