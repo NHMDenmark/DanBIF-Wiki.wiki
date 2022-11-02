@@ -14,7 +14,7 @@ DanBIF er en del af Sektionen for Digitale Samlinger under Statens Naturhistoris
 
 [<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/arter-logo-pos.jpeg" width=15%>](https://arter.dk/landing-page)
 
-[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/gbif-standard-logo-green.png" width=20%>](https://www.gbif.org) 
+[<img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/gbif-standard-logo-green.png" width=15%>](https://www.gbif.org) 
 
   
 ### Sådan deler du data i GBIF og Arter
