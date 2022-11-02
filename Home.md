@@ -1,4 +1,4 @@
-# Velkommen til DanBIFs Wiki-side
+# Velkommen til DanBIFs Wiki side
 
 <img align="right" src="https://raw.githubusercontent.com/NHMDenmark/DanBIF-Wiki/main/Wiki/Billeder/DB_logo_72dpi_CMYK.gif" width=35%>
 
