@@ -30,7 +30,7 @@ I Wiki'en finder du al relevant information om, hvordan du deler data i GBIF og 
 **Guide til Wiki ved publicering af data:**
 
 *Første skridt: Opstilling og formatering af data*<br>
-For at kunne publicere data i GBIF, skal data opstilles og formateres, så at de er kompatible med GBIFs dataportal. Til dette formål har wikien to spor, som man kan vælge imellem. [Spor 1](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-1---Sådan-opstiller-og-formaterer-du-data-selv) er til dem, som har erfaring med at opstille data, og som har mod på at følge en vejledning og opstille data selv, og [Spor 2](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-2---Få-hjælp-til-at-komme-igang) er til dem, som har brug for hjælp til overhovedet at komme i gang. Vælg det spor, som er relevant for dig.
+For at kunne publicere data i GBIF, skal data opstilles og formateres, så at de er kompatible med GBIFs dataportal. Til dette formål har wikien to spor, som man kan vælge imellem. [Spor 1](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-1-–-Sådan-opstiller-og-formaterer-du-data-selv) er til dem, som har erfaring med at opstille data, og som har mod på at følge en vejledning og opstille data selv, og [Spor 2](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-2-–-Få-hjælp-til-at-komme-igang) er til dem, som har brug for hjælp til overhovedet at komme i gang. Vælg det spor, som er relevant for dig.
 
 **OBS!** Hvis du vælger Spor 1, og du endnu ikke har været i kontakt med [DanBIF](mailto:danbif@snm.ku.dk) om publicering af data, må du meget gerne give os besked på mail om, at du godt kunne tænke dig at dele data i GBIF. Så er vi forberedte på, at der er ny data på vej.
 
