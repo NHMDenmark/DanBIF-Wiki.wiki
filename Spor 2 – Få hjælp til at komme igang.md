@@ -25,7 +25,7 @@ Vi har lavet en kort tjekliste med de mest grundlæggende datafelter.
 * Lokalitetsnavn for artsfundet
 * Længdegrad for lokalitet
 * Breddegrad for lokalitet
-* [To-bogstavslandekode](https://www.iso.org/obp/ui/#search) for lokalitet  
+* [To-bogstavslandekode](https://www.iso.org/iso-3166-country-codes.html) for lokalitet  
 
 Og hvis du er nysgerrig, kan du tage et kig på den vejledning, som vi vil tage udgangspunkt i til det indledende møde:
 
