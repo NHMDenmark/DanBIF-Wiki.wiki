@@ -10,8 +10,8 @@ På mødet vil vi også drøfte, hvor meget hjælp du forventer at få brug for 
 
 Hvis du har mod på det (men det er ikke et krav), er det en god ide inden mødet at sørge for, at nogle af de basale kriterier er på plads. Disse inkluderer:
 
-* At data er opstillet i et regneark
-* At data er indført på en konsistent måde
+* At data er opstillet i et regneark, hvor hver række repræsenterer ét artsfund, og hver kolonne repræsenterer én type af information om det artsfund
+* At data for hver kolonne er indført på en ensartet måde
 
 Hvis du har styr på de to ovenstående punkter, kan du derudover tage et kig på dit data og sørge for, at nogle af de grundlæggende typer af information (datafelter) er på plads. 
 
@@ -20,12 +20,12 @@ Vi har lavet en kort tjekliste med de mest grundlæggende datafelter.
 **Tjekliste:**  
 
 * Løbenummer 
-* Videnskabeligt artsnavn med author og årstal
+* Videnskabeligt artsnavn med autor og årstal
 * Dato for artsfundet
 * Lokalitetsnavn for artsfundet
 * Længdegrad for lokalitet
 * Breddegrad for lokalitet
-* Landekode for lokalitet  
+* [To-bogstavslandekode](https://www.iso.org/obp/ui/#search) for lokalitet  
 
 Og hvis du er nysgerrig, kan du tage et kig på den vejledning, som vi vil tage udgangspunkt i til det indledende møde:
 
