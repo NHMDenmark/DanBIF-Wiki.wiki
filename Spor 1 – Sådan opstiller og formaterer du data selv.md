@@ -28,8 +28,8 @@ For occurrence data leveres der ét regneark, hvor data opstilles i rækker og k
 
 Vi har samlet al relevant information om opstilling og formatering af occurrence data i et regneark. Regnearket består af tre dele:  
 
-1. En oversigt over GBIF-kolonner med deres navn og en forklaring på deres indhold samt eventuelle bestemte formateringsregler. Her finder du også links til yderligere information (bl.a. finder du i bunden et link til en oversigt over alle tilgængelige GBIF-kolonner), og der er en kolonne, hvor du kan udfylde med spørgsmål til os.
-2. Et eksempel-ark med udvalgte GBIF-kolonner, som kan kopieres og bruges til opstilling af din data.
+1. En oversigt over *udvalgte* GBIF-kolonner med deres navn og en forklaring på deres indhold samt eventuelle bestemte formateringsregler. Her finder du også links til yderligere information (bl.a. finder du i bunden et link til en oversigt over *alle* tilgængelige GBIF-kolonner), og der er en kolonne, hvor du kan udfylde med spørgsmål til os.
+2. Et eksempel-ark med de *udvalgte* GBIF-kolonner, som kan kopieres og bruges til opstilling af din data.
 3. Et separat ark med yderligere information om de tre licenser, som man kan vælge imellem for at angive andres brugsrettigheder over ens datasæt.
 
 **Regneark:**<br> 
@@ -50,9 +50,9 @@ For begge regneark gælder det, at data opstilles i rækker og kolonner. Hver r�
 
 Vi har samlet al relevant information om opstilling og formatering af sampling event data i et regneark. Regnearket består af 5 dele:
 
-1. En oversigt over GBIF-kolonner for dataindsamlingen med deres navn og en forklaring på deres indhold samt eventuelle bestemte formateringsregler. Her finder du også links til yderligere information (bl.a. finder du i bunden et link til en oversigt over alle tilgængelige GBIF-kolonner), og der er en kolonne, hvor du kan udfylde med spørgsmål til os.
-2. En oversigt over GBIF-kolonner ligesom 1. men for artsfundene.
-3. Et eksempel-ark til data om dataindsamlingen med udvalgte GBIF-kolonner, som kan kopieres og bruges til opstilling af din data.
+1. En oversigt over *udvalgte* GBIF-kolonner for dataindsamlingen med deres navn og en forklaring på deres indhold samt eventuelle bestemte formateringsregler. Her finder du også links til yderligere information (bl.a. finder du i bunden et link til en oversigt over *alle* tilgængelige GBIF-kolonner), og der er en kolonne, hvor du kan udfylde med spørgsmål til os.
+2. En oversigt over *udvalgte* GBIF-kolonner ligesom 1. men for artsfundene.
+3. Et eksempel-ark til data om dataindsamlingen med de *udvalgte* GBIF-kolonner, som kan kopieres og bruges til opstilling af din data.
 4. Et eksempel-ark ligesom 3. men til data om artsfundene.
 5. Et separat ark med yderligere information om de tre licenser, som man kan vælge imellem for at angive andres brugsrettigheder over ens datasæt.
 
