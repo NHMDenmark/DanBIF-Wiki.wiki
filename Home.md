@@ -8,7 +8,7 @@
 
 DanBIF varetager Danmarks medlemskab af Global Biodiversity Information Facility ([GBIF](https://www.gbif.org)). GBIF er det globale netværk for biodiversitetsdata. På GBIFs portal samles data fra hele verden om fund af dyr, planter, svampe og andre organismer. GBIF-data bruges bl.a. i forskning og naturforvaltning. 
 
-DanBIF gør danske, færøske og grønlandske biodiversitetsdata tilgængelige på GBIFs portal. Datapunkterne kommer fra hele verden, hvor Danmark har indsamlet viden om biodiversitet og derfor er kilden til data. Derudover samler og vedligeholder DanBIF en fortegnelse over samtlige arter i Danmark (Taxonbasen/Artsbogen i Arter.dk). 
+DanBIF godkender og kvalitetstjekker danske, færøske og grønlandske biodiversitetsdata og gør dem tilgængelige på GBIFs portal. Datapunkterne kommer fra hele verden, hvor Danmark har indsamlet viden om biodiversitet og derfor er kilden til data. Derudover samler og vedligeholder DanBIF en fortegnelse over samtlige arter i Danmark (Taxonbasen/Artsbogen i Arter.dk). 
 
 DanBIF er en del af Sektionen for Digitale Samlinger under Statens Naturhistoriske Museum ved Københavns Universitet.
 
@@ -32,10 +32,10 @@ I Wiki'en finder du al relevant information om, hvordan du deler data i GBIF og 
 *Første skridt: Opstilling og formatering af data*<br>
 For at kunne publicere data i GBIF, skal data opstilles og formateres, så at de er kompatible med GBIFs dataportal. Til dette formål har wikien to spor, som man kan vælge imellem. [Spor 1](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-1-–-Sådan-opstiller-og-formaterer-du-data-selv) er til dem, som har erfaring med at opstille data, og som har mod på at følge en vejledning og opstille data selv, og [Spor 2](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Spor-2-–-Få-hjælp-til-at-komme-igang) er til dem, som har brug for hjælp til overhovedet at komme i gang. Vælg det spor, som er relevant for dig.
 
-**OBS!** Hvis du vælger Spor 1, og du endnu ikke har været i kontakt med [DanBIF](mailto:danbif@snm.ku.dk) om publicering af data, må du meget gerne give os besked på mail om, at du godt kunne tænke dig at dele data i GBIF. Så er vi forberedte på, at der er ny data på vej.
+**OBS!** Hvis du vælger Spor 1, og du endnu ikke har været i kontakt med [DanBIF](mailto:danbif@snm.ku.dk) om publicering af data, må du meget gerne sende os en besked på mail med lidt information om dig selv og din data, og at du godt kunne tænke dig at dele data i GBIF. Så er vi forberedte på, at der er ny data på vej.
 
 *Andet skridt: Hvordan skal data publiceres?*<br>
-Data kan publiceres til GBIF på forskellige måder, så du skal tage stilling til, hvordan dit datasæt skal publiceres, og hvem der eventuelt skal stå som publisher. Wiki-siden [Sådan publiceres data i GBIF](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Sådan-publiceres-data-i-GBIF) introducerer mulighederne, men den endelige beslutning plejer at foregå i samråd og med yderligere vejledning fra DanBIF.
+Data kan publiceres i GBIF på forskellige måder, så du skal tage stilling til, hvordan dit datasæt skal publiceres, og hvem der eventuelt skal stå som publisher. Wiki-siden [Sådan publiceres data i GBIF](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Sådan-publiceres-data-i-GBIF) introducerer mulighederne, men den endelige beslutning plejer at foregå i samråd og med yderligere vejledning fra DanBIF.
 
 *Tredje skridt: Forbered metadata*<br>
 Når dit datasæt publiceres i GBIF, publiceres det sammen med information om datasættet (metadata), herunder hvad det er for et datasæt, hvor det kommer fra, og hvem der har skabt det. En del af den information har vi brug for din hjælp til at skrive. Se siden [Publicering af metadata](https://github.com/NHMDenmark/DanBIF-Wiki/wiki/Publicering-af-metadata) for en liste over, hvad du skal forberede.
