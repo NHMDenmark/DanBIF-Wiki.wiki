@@ -23,13 +23,12 @@ Første skridt er at sørge for, at filen med datasættet er gemt som en csv-fil
 1. Klik "LOGIN" i højre hjørne og log ind med din bruger
 1. Vælg "Manage Resources" fra menuen øverst på siden
 1. Find dit datasæt på listen og vælg det
-1. Under "Source Data" vælger du "File" fra listen (der hvor der står "Database")
-1. Klik på "Choose File"
+1. Under "Source Data" klikker du på "+ Add" i øverste højre hjørne (hvorefter der popper en boks op)
+1. Fanen "File" burde være valgt allerede, men ellers vælg fanen "File" og klik på "Choose files"
 1. Find og vælg din fil - OBS! Filen skal være i csv
-1. Klik "ADD" i IPT'en (under "Choose File")
-1. Hvis filnavnet er identisk med den forrige versions, bliver du spurgt, om du vil overskrive den gamle version med den nye - vælg "YES"
-1. Tjek at informationen om antallet af rækker og kolonner ser korrekt ud
-1. Rul ned til "Published Versions" og klik "PUBLISH"
+1. Hvis filnavnet er identisk med den forrige versions, bliver du spurgt, om du vil overskrive den gamle version med den nye - vælg "Confirm" og klik derefter på "Upload"
+1. Tjek at informationen om antallet af rækker og kolonner under filnavnet ser korrekt ud
+1. Rul ned til "Publication" og klik på "Publish" i øverste højre hjørne
 
 Herefter bliver du dirigeret videre til en ny side, hvor du kan se, om genpubliceringen var succesfuld eller ej. Hvis IPT'en melder fejl, kan du bruge dens afrapportering til at finde fejlen. Efter fejlene er blevet rettet, kan du prøve at genpublicere igen (følg punkt 5-11 men vælg versionen med fejlrettelserne).
 
