@@ -18,7 +18,7 @@ Så hvis du leverer datasæt til publicering i GBIF, som indeholder artsfund, de
 
 ### Datasæt direkte i Arter
 
-Hvis du har en bruger på Arter, er det muligt ved hjælp af Arters support at få importeret et større datasæt med artsfund direkte i Arter. Artsfundene vil derefter fremgå som fund på din bruger på ligefod med de fund, som du har indberettet via arter.dk eller Arter app'en. Artsfundene i datasættet skal opfylde de samme tre kriterier, som er gældende for artsfund synkroniseret fra GBIF (se ovenfor).
+Hvis du har en bruger på Arter, er det muligt ved hjælp af Arters support at få importeret et større datasæt med artsfund direkte i Arter. Artsfundene vil derefter fremgå som fund på din bruger på lige fod med de fund, som du har indberettet via arter.dk eller Arter app'en. Artsfundene i datasættet skal opfylde de samme tre kriterier, som er gældende for artsfund synkroniseret fra GBIF (se ovenfor).
 
 Denne løsning er tænkt som en éngangs-import især for brugere, som gerne vil "flytte over" i Arter med deres løbende artsfund, og som på denne måde vil kunne få deres bagkatalog af artsfund med sig over i Arter. 
 
