@@ -10,3 +10,5 @@ Dette inkluderer:
 * Hvorvidt du forventer, at der kommer opdateringer til datasættet med nye artsfund
 
 Titel og beskrivelse skal være på engelsk, men hvis du foretrækker at skrive det på dansk, kan vi hjælpe med at få det oversat.
+
+**OBS!** Hvis datasættet skal synkroniseres til visning på Arter.dk, skal vi bruge titel og beskrivelse på engelsk OG dansk. De danske udgaver bruger vi som metadata for datasættet på Arter.dk.
