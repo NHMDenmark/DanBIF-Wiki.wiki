@@ -7,11 +7,13 @@ Hvis man selv ønsker at stå for genpubliceringen, er det vigtigt, at den nye v
 * Filnavnet skal være det samme som for den forrige version
 * Der må ikke være tilføjet eller fjernet kolonner
 * Navnene på kolonnerne må ikke være blevet ændret
-* Rækkefølgen på kolonnerne skal være den samme som i den forrige version
+* Rækkefølgen på kolonnerne skal være den samme som i den forrige version 
 
 Hvis et eller flere af ovenstående punkter ikke er opfyldt, må du [kontakte DanBIF](mailto:danbif@snm.ku.dk) for at få hjælp til genpubliceringen.
 
 Udover at opfylde de ovenstående punkter skal datasættet indeholde unikke occurrenceIDs for hvert af artsfundene. Alle artsfund i den første/forrige version vil allerede have fået tildelt unikke occurrenceIDs, og disse skal forblive de samme. På denne måde vil eventuelle ændringer blive genpubliceret til de korrekte artsfund (fx ombestemmelse af art). Hvis den nye version indeholder nye artsfund, skal du sørge for at tildele disse unikke occurrenceIDs, der svarer til formatet af de andre occurrenceIDs i datasættet. Nye artsfund skal desuden overholde de samme retningslinjer for opstilling og formatering, som gælder for resten af datasættet.
+
+**OBS!** Ved genpublicering af et datasæt overskrives den tidligere version med den nye og opdaterede version. Det er derfor vigtigt, at den nye version indeholder tidligere publicerede artsfund udover eventuelt nytilføjede artsfund. Man må gerne fjerne enkelte tidligere publicerede artsfund fra datasættet, hvis årsagen er velbegrundet. Man skal dog være opmærksom på, at man vil få en meddelelse fra GBIF, hvis der fjernes en betydelig andel af tidligere publicerede artsfund fra datasættet.
 
 ### Trin for trin vejledning
 
