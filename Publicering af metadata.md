@@ -11,4 +11,4 @@ Dette inkluderer:
 
 Titel og beskrivelse skal være på engelsk, men hvis du foretrækker at skrive det på dansk, kan vi hjælpe med at få det oversat.
 
-**OBS!** Hvis datasættet skal synkroniseres til visning på Arter.dk, skal vi bruge titel og beskrivelse på engelsk OG dansk. De danske udgaver bruger vi som metadata for datasættet på Arter.dk.
+**OBS!** Hvis datasættet skal synkroniseres til visning på [Arter.dk](https://arter.dk/landing-page), skal vi bruge titel og beskrivelse på engelsk OG dansk. De danske udgaver bruger vi som metadata for datasættet på Arter.dk.
